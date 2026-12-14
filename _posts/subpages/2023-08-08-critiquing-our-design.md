@@ -19,7 +19,7 @@ permalink: /build-your-own-chatgpt/part-3-critiquing.html
     }
 </style>
 
-[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /projects/2023-04-18-build-your-own-chatgpt %})| [&lt; Back to Part 2: Implementing Our Chatbot]({% post_url /subpages/2023-08-06-implementing-our-chatbot %})|
+[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /papers/2023-04-18-build-your-own-chatgpt %})| [&lt; Back to Part 2: Implementing Our Chatbot]({% post_url /subpages/2023-08-06-implementing-our-chatbot %})|
 
 ## Table of Contents
 - toc
@@ -233,4 +233,4 @@ Recent work evaluated several highlighting techniques---font color, background c
 
 ChatGPT can provide links to sources that back up any number of its claims, with caution. Language models may not always be able to access the pieces of data in their training set that lead to their responses, so some systems search for external sources to support them. Even if these sources are credible and help users make decisions, these sources may not represent what the model is "thinking" or why it generated that response. In other words, sources that are added after generating a response is much like citing papers for an essay that has already been written: it does not explain the author's reasoning. We cannot use those sources to extrapolate why a model made a certain decision and if it is likely to make a similar decision in another circumstance. This may be acceptable in many cases, but the implications of how we portray a model's "thought process" are worth considering when it reaches millions of users every day.
 
-[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /projects/2023-04-18-build-your-own-chatgpt %})| <a href="/2023/04/18/build-your-own-chatgpt.html#conclusion">Next to Conclusion &gt;</a>|
+[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /papers/2023-04-18-build-your-own-chatgpt %})| <a href="/2023/04/18/build-your-own-chatgpt.html#conclusion">Next to Conclusion &gt;</a>|
