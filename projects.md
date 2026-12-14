@@ -1,25 +1,149 @@
 ---
 layout: default
 title: Projects
-published: false
 ---
-<h1 style="text-align: center;">Projects</h1>
 
-<p>Major projects, along with papers, talks, code, slides, posters, and other resources when available. I care about inclusive interfaces---if you have feedback on how I can make my work more accessible, send me an email!</p>
+<style>
+    .wrapper {
+        width: min(100% - 4rem, 1400px);
+        margin-inline: auto;
+        max-width: 80%;
+    }
 
-<p>Feel free to use my slides to reverse-engineer my figures for your talks. If you find my slides helpful, I would love to hear from you or be cited in your presentation. 😊</p>
+    .featured {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+        align-items: stretch;
+        margin-bottom: 1rem;
+    }
 
-<div style="display: flex; flex-direction: column; row-gap: 2vmin;">
+    .project {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        background: #fff;
+        border: 1px solid #E4E1D8;
+        border-radius: 16px;
+        overflow: hidden;
+        transition: border-color .15s ease, transform .15s ease;
+    }
+
+    .project:hover {
+        border-color: #B9B4A6;
+        transform: translateY(-2px);
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .project__content {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .project__eyebrow {
+        display: inline-block;
+        align-self: flex-start;
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        background: #E6F1FB;
+        color: #0C447C;
+        border-radius: 20px;
+        padding: 4px 10px;
+        margin-bottom: 0.75rem;
+        text-decoration: none;
+    }
+
+    .project__eyebrow--research { background: #EEEDFE; color: #3C3489; }
+    .project__eyebrow--evaluation { background: #EAF3DE; color: #27500A; }
+    .project__eyebrow--product { background: #E6F1FB; color: #0C447C; }
+
+    .project__image-placeholder {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        /* background: #EEECE6; */
+    }
+
+    .project__title {
+        /* font-family: 'Fraunces', serif; */
+        font-weight: 560;
+        /* font-size: 1.05rem; */
+        line-height: 1.3;
+        color: #1B1D22;
+        margin: 0 0 0.5rem;
+        min-height: calc(1.3em * 2);
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+    }
+
+    .project__summary {
+        font-size: 0.9rem;
+        color: #63625B;
+        line-height: 1.6;
+        margin: 0;
+        padding-bottom: 0.6rem;
+    }
+
+    .project__skills {
+        margin-top: auto;
+        margin-bottom: 0;
+        padding-top: 0.6rem;
+        border-top: 1px solid #EEECE4;
+        font-size: 0.75rem;
+        color: #8A8880;
+    }
+
+    @media (max-width: 1000px) {
+        .featured {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 640px) {
+        .wrapper {
+            width: min(100% - 2rem, 1400px);
+        }
+
+        .featured {
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+    }
+</style>
+
+<div class="wrapper">
+  <h1 style="text-align: center;">Projects</h1>
+  <h2 style="text-align: center;">Featured Work</h2>
+  <!-- <p style="text-align: center;">A selection of projects spanning AI product design, user research, and evaluation.</p> -->
+
+  <div class="featured">
     {% for post in site.posts %}
-        {% if post.path contains 'projects' %}
-        <div style="display: flex; align-items: center; column-gap: 3%;">
-            <img src="{{ post.thumbnail }}" alt="" style="object-fit: scale-down; height: auto; width: 20%;">
-            <div style="display: flex; flex-direction: column; align-items: flex-start;">
-                <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
-                <p>Posted: {{ post.date | date: "%b %d, %Y" }} | Modified: {{ post.modified | date: "%b %d, %Y" }}</p>
-                <p>{{ post.summary }}</p>
+      {% if post.path contains 'projects' %}
+        {% unless post.hide %}
+          <a class="project" href="{{ post.url }}">
+              <img src="{{ post.thumbnail }}" alt="{{ post.title }}">
+              <!-- <div class="project__eyebrow--{{ post.eyebrow_label }} project__image-placeholder"></div> -->
+            <div class="project__content">
+                {% if post.project_type %}
+                    <span class="project__eyebrow project__eyebrow--{{ post.eyebrow_label }}">{{ post.project_type }}</span>
+                {% endif %}
+                <h3 class="project__title">{{ post.title }}</h3>
+                <p class="project__summary">{{ post.summary }}</p>
+                <p class="project__skills">{{ post.skills }}</p>
             </div>
-        </div>
-        {% endif %}
+          </a>
+        {% endunless %}
+      {% endif %}
     {% endfor %}
+  </div>
+
+
+<h2 style="text-align: center;">Playground</h2>
+<p style="text-align: center;">Smaller experiments, prototypes, and ideas I’ve explored for fun.</p>
+
 </div>
