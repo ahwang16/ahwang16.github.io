@@ -1,9 +1,12 @@
 ---
 title: Build Your Own ChatGPT
 summary: >
-    Tutorial on implementing and critiquing a chatbot powered by large language models, written for my PhD candidacy exam.
+    Tutorial on implementing and critiquing a chatbot powered by large language models, written for my PhD research qualifier.
 layout:  post
 modified: 2023-08-08
+pubdate: 2023-04-18
+venue: PhD Research Qualifier
+authors: <strong><i>Alyssa Hwang</i></strong>.
 thumbnail: /assets/images/project_thumbnails/chatbot_icon.jpg
 category: projects
 ---

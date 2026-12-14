@@ -1,10 +1,13 @@
 ---
-title: "Rewriting the Script"
+title: "Rewriting the Script: Adapting Text Instructions for Voice Interaction"
 summary: >
     In-depth observational study of challenges and potential solutions for voice 
     assistants that guide users through complex tasks.
 layout:  post
 modified: 2023-11-22
+pubdate: 2023-07-10
+venue: DIS 2023
+authors: <strong><i>Alyssa Hwang</i></strong>, Natasha Oza, Chris Callison-Burch, Andrew Head.
 thumbnail: /assets/images/project_thumbnails/rewriting_the_script_thumbnail.png
 category: projects
 ---

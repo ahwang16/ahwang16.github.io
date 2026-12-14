@@ -5,6 +5,9 @@ summary: >
     evaluation framework based on techniques in the social sciences and HCI.
 layout:  post
 modified: 2024-02-05
+pubdate: 2023-11-03
+venue: arXiv
+authors: <strong><i>Alyssa Hwang</i></strong>, Andrew Head, Chris Callison-Burch.
 thumbnail: /assets/images/grounded_intuition/grounded_intuition_icon.png
 category: projects
 ---

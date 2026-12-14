@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Projects
+published: false
 ---
 <h1 style="text-align: center;">Projects</h1>
 
