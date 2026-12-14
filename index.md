@@ -8,13 +8,12 @@ layout: home
             alt="Headshot of Alyssa Hwang">
     </div>
     <h2><a href="/fun">Alyssa Hwang</a></h2>
-    <p>PhD Graduate</p>
-    <a href="https://www.cis.upenn.edu/">Computer and Information Science</a>
-    <a href="https://www.upenn.edu/">University of Pennsylvania</a>
+    <p>Data & AI Consultant<br>
+    <a href="https://www.artefact.com/" target="_blank" rel="noopener noreferrer">Artefact</a></p>
     <p>she/her/hers <a href="https://namedrop.io/alyssahwang">🔈</a></p>
     <div>
         <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="https://github.com/ahwang16">GitHub</a>
-        <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=Tb-h12kAAAAJ&hl=en">Google Scholar</a>
+        <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=5IyLsmcAAAAJ">Google Scholar</a>
         <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/alyssa-hwang/">LinkedIn</a>
         <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="assets/files/Alyssa_Hwang_Resume.pdf">Resume</a>
     </div>
