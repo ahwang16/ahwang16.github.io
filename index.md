@@ -1,5 +1,11 @@
 ---
 layout: home
+description: "Alyssa Hwang is a Data & AI Consultant at Artefact with a PhD in computer science from the University of Pennsylvania."
+image: # shown in link previews (iMessage, Slack, LinkedIn, etc.)
+  path: /assets/images/link-preview.png
+  width: 1200
+  height: 630
+  alt: "Alyssa Hwang, Data & AI Consultant, Human–AI Interaction"
 ---
 
 <div class="profile">
