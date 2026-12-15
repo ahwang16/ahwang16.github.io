@@ -2,20 +2,19 @@
 layout: home
 ---
 
-<div style="display: flex; justify-content: center; align-content: center;  flex-direction: column; align-items: center; text-align: center">
-    <div style="border-radius: 50%; overflow: hidden; width: 35%;">
-        <img src="assets/images/hwang headshot final.png"
-            alt="Headshot of Alyssa Hwang">
-    </div>
-    <h2><a href="/fun">Alyssa Hwang</a></h2>
-    <p>Data & AI Consultant<br>
-    <a href="https://www.artefact.com/" target="_blank" rel="noopener noreferrer">Artefact</a></p>
-    <p>she/her/hers <a href="https://namedrop.io/alyssahwang">🔈</a></p>
-    <div>
-        <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="https://github.com/ahwang16">GitHub</a>
-        <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=5IyLsmcAAAAJ">Google Scholar</a>
-        <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/alyssa-hwang/">LinkedIn</a>
-        <a class="button lightbg" target="_blank" rel="noopener noreferrer" href="assets/files/Alyssa_Hwang_Resume.pdf">Resume</a>
+<div class="profile">
+    <img class="profile-photo" src="assets/images/hwang headshot final.png"
+        alt="Headshot of Alyssa Hwang">
+    <div class="profile-text">
+        <h2 class="profile-name"><a href="/fun">Alyssa Hwang</a></h2>
+        <p class="profile-role">Data &amp; AI Consultant at <a href="https://www.artefact.com/" target="_blank" rel="noopener noreferrer">Artefact</a></p>
+        <p class="profile-pronouns">she/her/hers <a href="https://namedrop.io/alyssahwang">🔈</a></p>
+        <div class="profile-links">
+            <a class="pill" target="_blank" rel="noopener noreferrer" href="https://github.com/ahwang16">GitHub</a>
+            <a class="pill" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=5IyLsmcAAAAJ">Google Scholar</a>
+            <a class="pill" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/alyssa-hwang/">LinkedIn</a>
+            <a class="pill" target="_blank" rel="noopener noreferrer" href="assets/files/Alyssa_Hwang_Resume.pdf">Resume</a>
+        </div>
     </div>
 </div>
 

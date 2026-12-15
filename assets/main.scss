@@ -104,3 +104,85 @@ code {
 .colab:hover {
     background-color: #E87109;
 }
+/* Homepage profile header */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin: 16px 0 40px;
+}
+
+.profile-photo {
+    width: 170px;
+    height: 170px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 0 4px #fff, 0 0 0 7px $brand-color;
+}
+
+.profile-name {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 0 0 6px;
+
+    a, a:visited {
+        color: $text-color;
+    }
+}
+
+.profile-role {
+    font-size: 17px;
+    margin: 0;
+}
+
+.profile-pronouns {
+    font-size: 14px;
+    color: $grey-color;
+    margin: 4px 0 18px;
+
+    a:hover {
+        text-decoration: none;
+    }
+}
+
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.pill,
+.pill:visited {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3a2a5c;
+    padding: 7px 16px;
+    border: 1px solid #E3D6FB;
+    border-radius: 999px;
+    background-color: #F6F1FF;
+    transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.pill:hover {
+    color: #2b1a4f;
+    text-decoration: none;
+    background-color: $brand-color;
+    border-color: $brand-color;
+    transform: translateY(1px);
+    box-shadow: inset 0 2px 4px rgba(60, 30, 120, 0.25);
+}
+
+@include media-query($on-palm) {
+    .profile {
+        flex-direction: column;
+        text-align: center;
+        gap: 22px;
+    }
+
+    .profile-links {
+        justify-content: center;
+    }
+}
