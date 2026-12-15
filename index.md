@@ -27,7 +27,7 @@ layout: home
     
     <p>I also care deeply about education, mentorship, and community building. At Penn, I served as chair of the CIS Doctoral Association and founded our department's Mentorship Program.</p>
 
-    <p>Beyond work, I enjoy designing and knitting my own <a href="/assets/images/fun/columbia_scarf.jpeg">fantastical scarves</a>, playing with absurdity (check out <a class="chaos-chess" href="https://alyssahwang.com/chaos-chess" aria-label="Chaos Chess"><span>C</span><span>h</span><span>a</span><span>o</span><span>s</span> <span>C</span><span>h</span><span>e</span><span>s</span><span>s</span></a>!), writing with fountain pens, browsing bookstores for way too long, and improvising one-pot meals in the kitchen.</p>
+    <p>Beyond work, I enjoy designing and knitting my own <a href="/assets/images/fun/columbia_scarf.jpeg">fantastical scarves</a>, playing with absurdity (check out <a class="chaos-chess" href="https://alyssahwang.com/chaos-chess" aria-label="Chaos Chess"><span>C</span><span>h</span><span>a</span><span>o</span><span>s</span> <span>C</span><span>h</span><span>e</span><span>s</span><span>s</span></a>!), browsing bookstores for way too long, and improvising one-pot meals in the kitchen.</p>
 
     <p>alyssahwang at alumni dot upenn dot edu</p>
 </div>
