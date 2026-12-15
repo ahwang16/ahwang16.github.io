@@ -1,7 +1,7 @@
 ---
 ---
 @import "{{ site.theme }}";
-@import url('https://fonts.googleapis.com/css2?family=Signika+Native&family=Noto+Sans&family=Courier+Prime&family=Raleway&family=Nunito&family=Zen+Kaku+Gothic+New&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Signika+Native&family=Noto+Sans&family=Courier+Prime&family=Raleway:wght@400;500;600;700&family=Nunito&family=Zen+Kaku+Gothic+New&display=swap');
 
 * {
     font-family: "Raleway", "Zen Kaku Gothic New", sans-serif, "Signika Native";
@@ -185,4 +185,16 @@ code {
     .profile-links {
         justify-content: center;
     }
+}
+
+/* Chaos Chess link: letters alternate the logo's purple and pink */
+.chaos-chess,
+.chaos-chess:hover {
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #B36BE6;
+    text-underline-offset: 3px;
+
+    span:nth-child(odd) { color: #B36BE6; }
+    span:nth-child(even) { color: #EE6AB4; }
 }

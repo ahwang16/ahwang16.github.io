@@ -21,10 +21,14 @@ layout: home
 <h1>Welcome!</h1>
 
 <div style="display: flex; justify-content: center; align-content: center; flex-direction: column;">
-    <p>I graduated with my PhD in computer science from the University of Pennsylvania, where I was co-advised by <a href="https://boonloo.cis.upenn.edu/">Boon Thau Loo</a> and <a href="https://www.andrewhead.info">Andrew Head</a>. I studied <b>user interfaces for fine-grained integration of information</b>. I am broadly interested in designing AI-driven products that make complex information easier to understand. I enjoy thinking about many modalities, like reading tools or voice interaction. I am experienced with user research, LLM prototyping, and mixed-methods analysis.</p>
-    <h2>More about me</h2>
-    <p>Beyond research, I was "chair emerita" of the <a href="https://penn-cisda.github.io">CIS Doctoral Association</a> and the founder of our department's Mentorship Program. I have interned at Google and AWS, and my work has been featured by Tech Crunch, the Associated Press, and over 100 other US news outlets. My first three years were supported by the <a href="https://www.nsfgrfp.org/">NSF Graduate Research Fellowship Program</a>. I received an MS in Computer and Information Studies from Penn while working on my PhD. I also hold a BS in Computer Science from Columbia University, where I conducted research at the Natural Language Text Processing Lab and wrote an undergraduate thesis with Professor <a href="http://www.cs.columbia.edu/~kathy/">Kathleen McKeown</a>.</p>
+    <p>I am a Data &amp; AI Consultant at <a href="https://www.artefact.com/" target="_blank" rel="noopener noreferrer">Artefact</a>, where I help design and develop AI-powered products.</p>
+
+    <p>I received my Ph.D. in Computer and Information Science from the University of Pennsylvania. My research explored how AI can help people make sense of complex information, from navigating scientific papers to following recipes in the kitchen. I am broadly interested in designing new ways for people to interact with AI.</p>
     
+    <p>I also care deeply about education, mentorship, and community building. At Penn, I served as chair of the CIS Doctoral Association and founded our department's Mentorship Program.</p>
+
+    <p>Beyond work, I enjoy designing and knitting my own <a href="/assets/images/fun/columbia_scarf.jpeg">fantastical scarves</a>, playing with absurdity (check out <a class="chaos-chess" href="https://alyssahwang.com/chaos-chess" aria-label="Chaos Chess"><span>C</span><span>h</span><span>a</span><span>o</span><span>s</span> <span>C</span><span>h</span><span>e</span><span>s</span><span>s</span></a>!), writing with fountain pens, browsing bookstores for way too long, and improvising one-pot meals in the kitchen.</p>
+
     <p>alyssahwang at alumni dot upenn dot edu</p>
 </div>
 
@@ -32,14 +36,15 @@ layout: home
 
 <div style="display: flex; justify-content: center; align-content: center; flex-direction: column;">
     <ul>
+        <li> Dec 14, 2026: Wow, time does fly, doesn't it? I have been at <a href="https://www.artefact.com/" target="_blank" rel="noopener noreferrer">Artefact</a> as a Data & AI Consultant for a few months and love it. Looking forward to getting involved in more AI product builds.</li>
         <li> Mar 26, 2026: Hi from Morocco! I am here for EACL. I also have posts on <a href="/about-me/personality-theories">personality theories</a> and <a href="/about-me/philly-eats-and-drinks">Philly restaurants</a>.</li>
         <li> Feb 25, 2026: Another one! <a href="/research-tips/phd-benchmarks">PhD progress benchmarks</a> to help you stay on track.</li>
         <li> Feb 20, 2026: Woohoo, two announcements in one day. This time, a blog post on <a href="/research-tips/email-a-phd">How to Email a PhD Student</a>.</li>
         <li> Feb 20, 2026: My latest preprint is available on arXiv: "<a href="https://arxiv.org/abs/2602.16895">Connecting the Dots: Surfacing Structure in Documents through AI-Generated Cross-Modal Links</a>."</li>
         <li> Feb 2, 2026: Fun one day on "<a href="/about-me/lifestyle-defaults">lifestyle defaults</a>."</li>
         <li> Jan 19, 2026: New post! Inspired by someone recently asking about the thesis proposal, I summarized some of my <a href="/research-tips/phd-reqs">tips and experiences</a> with the Penn CIS PhD graduation requirements.</li>
-        <li>Jan 9, 2026: I have some more free time now that I have graduated, so I am challenging myself to post at least once a week until I sign a job offer. My first new post: a <a href="/research-tips/stat-tests">flowchart for choosing a statistical significance test</a>.</li>
-        <li>Dec 18, 2025: Officially graduated! Check out my <a href="/papers/dissertation">dissertation and related projects</a>.</li>
+        <!-- <li>Jan 9, 2026: I have some more free time now that I have graduated, so I am challenging myself to post at least once a week until I sign a job offer. My first new post: a <a href="/research-tips/stat-tests">flowchart for choosing a statistical significance test</a>.</li> -->
+        <!-- <li>Dec 18, 2025: Officially graduated! Check out my <a href="/papers/dissertation">dissertation and related projects</a>.</li> -->
         <!-- <li>Nov 26, 2025: I successfully defended my PhD dissertation!</li> -->
         <!-- <li>Aug 4, 2025: I defended my thesis proposal. Officially a PhD candidate! 👩🏻‍🎓 I am on the industry job market and expect to graduate in December.</li> -->
         <!-- <li>Oct 21, 2024: New collaborations, publications, and pre-prints! <a href="https://aclanthology.org/2024.acl-long.674/">RAID: A Shared Benchmark for Robust Evaluation of Machine-Generated Text Detectors</a> (ACL 2024), <a href="https://aclanthology.org/2024.acl-short.2/">FanOutQA: A Multi-Hop, Multi-Document Question Answering Benchmark for Large Language Models</a> (ACL 2024), <a href="https://arxiv.org/abs/2410.03882">JumpStarter: Getting Started on Personal Goals with AI-Powered Context Curation</a> (in submission), and <a href="https://arxiv.org/abs/2402.18479">NewsQs: Multi-Source Question Generation for the Inquiring Mind</a> (AWS 2022 internship paper).</li> -->
