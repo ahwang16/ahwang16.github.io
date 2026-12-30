@@ -6,7 +6,7 @@ title: Papers
 
 I was a human-AI interaction researcher in a recent past life. During my PhD in particular, I focused on how we can integrate raw generative AI capabilities into useful, intuitive products/interfaces. To that end, my research spanned prototype-driven user research as well as principled approaches to leveraging LLMs.
 
-This section includes a list of my major publications, articles, and preprints, with the most recent first. Each page includes links to slide decks, demos, videos, and other resources when available. For my full publication record, visit my <a href="https://scholar.google.com/citations?user=Tb-h12kAAAAJ&hl=en">Google Scholar</a>.
+This section includes a list of my major publications, articles, and preprints, with the most recent first. Each page includes links to slide decks, demos, videos, and other resources when available. For my full publication record, visit my <a href="https://scholar.google.com/citations?user=5IyLsmcAAAAJ">Google Scholar</a>.
 
 <div style="display: flex; flex-direction: column; row-gap: 2vmin;">
     {% for post in site.posts %}

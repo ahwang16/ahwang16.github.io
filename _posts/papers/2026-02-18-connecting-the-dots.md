@@ -8,7 +8,7 @@ pubdate: 2026-02-18
 venue: arXiv
 authors: <strong><i>Alyssa Hwang</i></strong>, Hita Kambhamettu, Yue Yang, Ajay Patel, Joseph Chee Chang, Andrew Head.
 thumbnail: /assets/images/project_thumbnails/intfigs2.png
-category: projects
+category: papers
 ---
 
 <style>

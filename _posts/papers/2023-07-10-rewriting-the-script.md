@@ -9,7 +9,7 @@ pubdate: 2023-07-10
 venue: DIS 2023
 authors: <strong><i>Alyssa Hwang</i></strong>, Natasha Oza, Chris Callison-Burch, Andrew Head.
 thumbnail: /assets/images/project_thumbnails/rewriting_the_script_thumbnail.png
-category: projects
+category: papers
 ---
 <style>
 .responsive-wrap iframe{ max-width: 100%; aspect-ratio: 16 / 9; }

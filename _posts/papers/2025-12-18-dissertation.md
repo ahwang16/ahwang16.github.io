@@ -8,7 +8,7 @@ pubdate: 2025-12-18
 venue: PhD dissertation
 authors: <strong><i>Alyssa Hwang</i></strong>.
 thumbnail: /assets/images/project_thumbnails/dissertation_icon.png
-category: projects
+category: papers
 ---
 <style>
 .responsive-wrap iframe{ max-width: 100%; aspect-ratio: 16 / 9; }

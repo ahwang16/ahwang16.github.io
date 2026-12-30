@@ -19,7 +19,7 @@ permalink: /build-your-own-chatgpt/part-2-implementating.html
     }
 </style>
 
-[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /projects/2023-04-18-build-your-own-chatgpt %})
+[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /papers/2023-04-18-build-your-own-chatgpt %})
 
 | [&lt; Back to Part 1: Understanding GPT-3]({% post_url /subpages/2023-08-06-understanding-gpt %}) | [Next to Part 3: Critiquing Our Design &gt;]({% post_url /subpages/2023-08-08-critiquing-our-design %}) |
 
@@ -723,4 +723,4 @@ The `getResponse()` function and `keypress()` and `click()` event handlers are i
 
 | [&lt; Back to Part 1: Understanding GPT-3]({% post_url /subpages/2023-08-06-understanding-gpt %}) | [Next to Part 3: Critiquing Our Design &gt;]({% post_url /subpages/2023-08-08-critiquing-our-design %}) |
 
-[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /projects/2023-04-18-build-your-own-chatgpt %})
+[ &lt;&lt; Build Your Own ChatGPT Main Page]({% post_url /papers/2023-04-18-build-your-own-chatgpt %})

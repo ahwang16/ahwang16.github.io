@@ -12,7 +12,7 @@ permalink: /build-your-own-chatgpt/part-1-understanding.html
     }
 </style>
 
-| [&lt; Back to Build Your Own ChatGPT Main Page]({% post_url /projects/2023-04-18-build-your-own-chatgpt %}) | [Next to Part 2: Implementing Our Chatbot &gt;]({% post_url /subpages/2023-08-06-implementing-our-chatbot %}) |
+| [&lt; Back to Build Your Own ChatGPT Main Page]({% post_url /papers/2023-04-18-build-your-own-chatgpt %}) | [Next to Part 2: Implementing Our Chatbot &gt;]({% post_url /subpages/2023-08-06-implementing-our-chatbot %}) |
 
 ## Table of Contents
 - toc
@@ -148,4 +148,4 @@ Don't forget to save the name of your fine-tuned model so you can use it again l
 
 Both models generate similar output at the beginning, but vanilla `curie`'s wizard likes to cast spells about cake, which is not as wizardly as casting a spell about gold. More strikingly, both models are asked how to cast a spell, vanilla `curie` provides instructions for "cooking a cake in a pan" while fine-tuned `curie` tells us that we "must have a wand." Fine-tuning `curie` on the LIGHT dataset helped our wizard act more like a wizard!
 
-| [&lt; Back to Build Your Own ChatGPT Main Page]({% post_url /projects/2023-04-18-build-your-own-chatgpt %}) | [Next to Part 2: Implementing Our Chatbot &gt;]({% post_url /subpages/2023-08-06-implementing-our-chatbot %}) |
+| [&lt; Back to Build Your Own ChatGPT Main Page]({% post_url /papers/2023-04-18-build-your-own-chatgpt %}) | [Next to Part 2: Implementing Our Chatbot &gt;]({% post_url /subpages/2023-08-06-implementing-our-chatbot %}) |

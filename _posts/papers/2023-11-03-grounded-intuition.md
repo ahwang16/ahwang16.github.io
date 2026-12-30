@@ -9,7 +9,7 @@ pubdate: 2023-11-03
 venue: arXiv
 authors: <strong><i>Alyssa Hwang</i></strong>, Andrew Head, Chris Callison-Burch.
 thumbnail: /assets/images/grounded_intuition/grounded_intuition_icon.png
-category: projects
+category: papers
 ---
 <style>
 .responsive-wrap iframe{ max-width: 100%; aspect-ratio: 16 / 9; }

@@ -8,7 +8,7 @@ pubdate: 2023-04-18
 venue: PhD Research Qualifier
 authors: <strong><i>Alyssa Hwang</i></strong>.
 thumbnail: /assets/images/project_thumbnails/chatbot_icon.jpg
-category: projects
+category: papers
 ---
 <style>
 .responsive-wrap iframe {
