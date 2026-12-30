@@ -21,6 +21,8 @@ category: projects
 
 Voice assistants are well positioned to guide users through complicated tasks, but how well do they work in practice?
 
+This post walks through my DIS 2023 paper "<a href="https://dl.acm.org/doi/10.1145/3563657.3596059" target="_blank" rel="noopener noreferrer">Rewriting the Script: Adapting Text Instructions for Voice Interaction</a>." The <a href="/papers/rewriting-the-script">slides, video, and citation</a> are also available.
+
 <figure>
   <img src="/assets/files/project_articles/product_eval/hero.png" alt="Participant cooking in the kitchen">
   <figcaption>Participant cooking with Alexa during an in-home study session.</figcaption>
@@ -33,7 +35,7 @@ Voice assistants guide users through complex tasks by reading aloud text instruc
     <video style="width: 100%;" controls>
     <source src="/assets/files/project_articles/product_eval/example.mov" type="video/mp4">
     </video>
-    <figcaption>test</figcaption>
+    <figcaption>An actual <a href="https://www.foodnetwork.com/recipes/valerie-bertinelli/herb-roasted-salmon-with-tomato-avocado-salsa-8121686" target="_blank" rel="noopener noreferrer">recipe</a> step delivered by a fourth-generation Amazon Alexa Echo Dot.</figcaption>
 </figure>
 
 Reading and listening work differently. When reading, users have a lot of control over how they consume information. They can go faster or slower, reread something, skip ahead, or jump between different parts of the instructions. When listening, much of that control is transferred to the voice assistant.
@@ -191,3 +193,7 @@ Rather than treating these as independent features, we imagined how they could w
     </tr>
   </tbody>
 </table>
+
+The key idea is that a text instruction can be adapted quite straightforwardly into a format that is easier to hear, thanks to the almighty power of LLMs. Some quick experimentation with GPT-3 way back in the day showed more than promising results when applying the transformations from the table above.
+
+More importantly, this project shaped how I think about design in the context of AI. "Translating" text to voice is more than just reading it aloud, and building successful tools requires a deep understanding of how they will be used. I am deeply curious about what makes an interaction or product feel "native" to its context, a perspective I now bring to all of my future work.
