@@ -60,6 +60,7 @@ title: Projects
     .project__eyebrow--research { background: #EEEDFE; color: #3C3489; }
     .project__eyebrow--evaluation { background: #EAF3DE; color: #27500A; }
     .project__eyebrow--product { background: #E6F1FB; color: #0C447C; }
+    .project__eyebrow--play { background: #FBE8F7; color: #7D2A6E; }
 
     .project__image-placeholder {
         width: 100%;
@@ -124,7 +125,7 @@ title: Projects
   <div class="featured">
     {% for post in site.posts %}
       {% if post.path contains 'projects' %}
-        {% unless post.hide %}
+        {% unless post.hide or post.playground %}
           <a class="project" href="{{ post.url }}">
               <img src="{{ post.thumbnail }}" alt="{{ post.title }}">
               <!-- <div class="project__eyebrow--{{ post.eyebrow_label }} project__image-placeholder"></div> -->
@@ -132,7 +133,7 @@ title: Projects
                 {% if post.project_type %}
                     <span class="project__eyebrow project__eyebrow--{{ post.eyebrow_label }}">{{ post.project_type }}</span>
                 {% endif %}
-                <h3 class="project__title">{{ post.title }}</h3>
+                <h3 class="project__title">{{ post.title_html | default: post.title }}</h3>
                 <p class="project__summary">{{ post.summary }}</p>
                 <p class="project__skills">{{ post.skills }}</p>
             </div>
@@ -145,5 +146,26 @@ title: Projects
 
 <h2 style="text-align: center;">Playground</h2>
 <p style="text-align: center;">Smaller experiments, prototypes, and ideas I’ve explored for fun.</p>
+
+  <div class="featured">
+    {% for post in site.posts %}
+      {% if post.path contains 'projects' %}
+        {% if post.playground and post.hide != true %}
+          <a class="project" href="{{ post.url }}">
+              <img src="{{ post.thumbnail }}" alt="{{ post.title }}">
+              <!-- <div class="project__eyebrow--{{ post.eyebrow_label }} project__image-placeholder"></div> -->
+            <div class="project__content">
+                {% if post.project_type %}
+                    <span class="project__eyebrow project__eyebrow--{{ post.eyebrow_label }}">{{ post.project_type }}</span>
+                {% endif %}
+                <h3 class="project__title">{{ post.title_html | default: post.title }}</h3>
+                <p class="project__summary">{{ post.summary }}</p>
+                <p class="project__skills">{{ post.skills }}</p>
+            </div>
+          </a>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </div>
 
 </div>

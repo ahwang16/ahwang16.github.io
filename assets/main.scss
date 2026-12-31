@@ -1,10 +1,23 @@
 ---
 ---
 @import "{{ site.theme }}";
-@import url('https://fonts.googleapis.com/css2?family=Signika+Native&family=Noto+Sans&family=Courier+Prime&family=Raleway:wght@400;500;600;700&family=Nunito&family=Zen+Kaku+Gothic+New&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Signika+Native&family=Noto+Sans&family=Courier+Prime&family=Raleway:wght@400;500;600;700&family=Nunito:wght@400;800&family=Zen+Kaku+Gothic+New&display=swap');
 
 * {
     font-family: "Raleway", "Zen Kaku Gothic New", sans-serif, "Signika Native";
+}
+
+// The game's name in its brand font and colors
+.oh-so-wordy,
+.oh-so-wordy span {
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    color: #BF52AA;
+    white-space: nowrap;
+}
+
+.oh-so-wordy span {
+    color: #E8A3DE;
 }
 
 code {
