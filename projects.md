@@ -120,9 +120,10 @@ title: Projects
 <div class="wrapper">
   <h1 style="text-align: center;">Projects</h1>
   <h2 style="text-align: center;">Featured Work</h2>
-  <!-- <p style="text-align: center;">A selection of projects spanning AI product design, user research, and evaluation.</p> -->
+    <p style="text-align: center;">My most significant projects, mostly from my PhD.</p>
 
   <div class="featured">
+
     {% for post in site.posts %}
       {% if post.path contains 'projects' %}
         {% unless post.hide or post.playground %}
