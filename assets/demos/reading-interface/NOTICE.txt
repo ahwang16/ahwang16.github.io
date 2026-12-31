@@ -1,0 +1,33 @@
+Reading Interface Demo
+Copyright (c) 2024 Alyssa Hwang
+
+The MIT License in LICENSE.txt covers the demo code written by Alyssa Hwang:
+  static/app.js
+  static/app_points.js
+  static/app_utils.js (except the portion noted below)
+  static/sam2.css
+
+It does not cover the following material, which belongs to its respective
+owners and keeps its own terms.
+
+Paper content (text and figures in index.html, paper-data.json,
+static/resources/figures/, and static/ui-mockups_files/)
+  "Generating Automatic Feedback on UI Mockups with Large Language Models"
+  Peitong Duan, Jeremy Warner, Yang Li, and Bjoern Hartmann. CHI 2024.
+  https://doi.org/10.1145/3613904.3642782
+  CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+  Changes: added interactive points, highlights, AI-generated descriptions,
+  and navigation features.
+
+Third-party code
+  Event debouncing in static/app_utils.js: based on ScholarPhi, Apache 2.0
+    https://github.com/allenai/scholarphi
+  jQuery 1.11.1: MIT, https://jquery.org/license
+  Bootstrap 3.3.5: MIT, https://github.com/twbs/bootstrap
+  static/jquery.proximity.js: James Padolsey
+    http://github.com/jamespadolsey/jQuery-plugins/proximity-event/
+  static/other.css, static/ui-mockups_files/main.css, and
+  static/ui-mockups_files/bibCit.js: include styles and scripts from the
+    ACM Digital Library and MathJax
+
+Icons in static/resources/icons/ are not covered by the MIT License.
