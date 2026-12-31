@@ -45,6 +45,12 @@
     }
   }
 
+  // Projects stands out in the accent color
+  .page-link[href$="/projects"] {
+    color: $brand-color;
+    font-weight: 700;
+  }
+
   @include media-query($on-palm) {
     position: absolute;
     top: 9px;

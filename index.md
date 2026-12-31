@@ -42,13 +42,14 @@ image: # shown in link previews (iMessage, Slack, LinkedIn, etc.)
 
 <div style="display: flex; justify-content: center; align-content: center; flex-direction: column;">
     <ul>
+        <li> Dec 30, 2026: At long last, I have finally updated my <a href="/projects">projects page</a>. Check it out! It includes some new pet projects, <a class="game-link game-link--oh-so-wordy" href="/projects/oh-so-wordy"><span class="oh-so-wordy">Oh So Wordy<span>!</span></span></a> and <a class="game-link game-link--chaos-chess" href="/projects/chaos-chess"><span class="chaos-chess-name">CHAOS <span>CHESS</span></span></a>.</li>
         <li> Dec 14, 2026: Wow, time does fly, doesn't it? I have been at <a href="https://www.artefact.com/" target="_blank" rel="noopener noreferrer">Artefact</a> as a Data & AI Consultant for a few months and love it. Looking forward to getting involved in more AI product builds.</li>
         <li> Mar 26, 2026: Hi from Morocco! I am here for EACL. I also have posts on <a href="/about-me/personality-theories">personality theories</a> and <a href="/about-me/philly-eats-and-drinks">Philly restaurants</a>.</li>
         <li> Feb 25, 2026: Another one! <a href="/research-tips/phd-benchmarks">PhD progress benchmarks</a> to help you stay on track.</li>
         <li> Feb 20, 2026: Woohoo, two announcements in one day. This time, a blog post on <a href="/research-tips/email-a-phd">How to Email a PhD Student</a>.</li>
-        <li> Feb 20, 2026: My latest preprint is available on arXiv: "<a href="https://arxiv.org/abs/2602.16895">Connecting the Dots: Surfacing Structure in Documents through AI-Generated Cross-Modal Links</a>."</li>
-        <li> Feb 2, 2026: Fun one day on "<a href="/about-me/lifestyle-defaults">lifestyle defaults</a>."</li>
-        <li> Jan 19, 2026: New post! Inspired by someone recently asking about the thesis proposal, I summarized some of my <a href="/research-tips/phd-reqs">tips and experiences</a> with the Penn CIS PhD graduation requirements.</li>
+        <!-- <li> Feb 20, 2026: My latest preprint is available on arXiv: "<a href="https://arxiv.org/abs/2602.16895">Connecting the Dots: Surfacing Structure in Documents through AI-Generated Cross-Modal Links</a>."</li> -->
+        <!-- <li> Feb 2, 2026: Fun one day on "<a href="/about-me/lifestyle-defaults">lifestyle defaults</a>."</li> -->
+        <!-- <li> Jan 19, 2026: New post! Inspired by someone recently asking about the thesis proposal, I summarized some of my <a href="/research-tips/phd-reqs">tips and experiences</a> with the Penn CIS PhD graduation requirements.</li> -->
         <!-- <li>Jan 9, 2026: I have some more free time now that I have graduated, so I am challenging myself to post at least once a week until I sign a job offer. My first new post: a <a href="/research-tips/stat-tests">flowchart for choosing a statistical significance test</a>.</li> -->
         <!-- <li>Dec 18, 2025: Officially graduated! Check out my <a href="/papers/dissertation">dissertation and related projects</a>.</li> -->
         <!-- <li>Nov 26, 2025: I successfully defended my PhD dissertation!</li> -->

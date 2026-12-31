@@ -225,3 +225,20 @@ code {
     span:nth-child(odd) { color: #B36BE6; }
     span:nth-child(even) { color: #EE6AB4; }
 }
+
+// Styled game names in running text, underlined so they read as links
+.game-link,
+.game-link:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+.game-link:hover {
+    text-decoration-thickness: 3px;
+}
+
+.game-link--oh-so-wordy,
+.game-link--oh-so-wordy:hover { text-decoration-color: #BF52AA; }
+.game-link--chaos-chess,
+.game-link--chaos-chess:hover { text-decoration-color: #B36BE6; }
