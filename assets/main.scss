@@ -1,7 +1,7 @@
 ---
 ---
 @import "{{ site.theme }}";
-@import url('https://fonts.googleapis.com/css2?family=Signika+Native&family=Noto+Sans&family=Courier+Prime&family=Raleway:wght@400;500;600;700&family=Nunito:wght@400;800&family=Zen+Kaku+Gothic+New&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Signika+Native&family=Noto+Sans&family=Courier+Prime&family=Raleway:wght@400;500;600;700&family=Nunito:wght@400;800&family=Baloo+2:wght@800&family=Zen+Kaku+Gothic+New&display=swap');
 
 * {
     font-family: "Raleway", "Zen Kaku Gothic New", sans-serif, "Signika Native";
@@ -18,6 +18,20 @@
 
 .oh-so-wordy span {
     color: #E8A3DE;
+}
+
+// CHAOS CHESS in the logo's purple and pink (the logo is drawn; this is a similar font)
+.chaos-chess-name,
+.chaos-chess-name span {
+    font-family: "Baloo 2", sans-serif;
+    font-weight: 800;
+    line-height: 1;
+    color: #B36BE6;
+    white-space: nowrap;
+}
+
+.chaos-chess-name span {
+    color: #EE6AB4;
 }
 
 code {
