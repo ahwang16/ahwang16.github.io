@@ -61,6 +61,7 @@ title: Projects
     .project__eyebrow--evaluation { background: #EAF3DE; color: #27500A; }
     .project__eyebrow--product { background: #E6F1FB; color: #0C447C; }
     .project__eyebrow--play { background: #FBE8F7; color: #7D2A6E; }
+    .project__eyebrow--information { background: #FDEEE6; color: #8A3413; }
 
     .project__image-placeholder {
         width: 100%;
